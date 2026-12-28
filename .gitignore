@@ -1,0 +1,9 @@
+node_modules/
+dist/
+electron-dist/
+dist-installer/
+.vite/
+*.log
+
+# Local Agent configuration and skills are development-only and should not be committed.
+.agents/

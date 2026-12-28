@@ -1,0 +1,11 @@
+:root[data-theme="dark"] {
+  color-scheme:dark;
+  --color-primary:#3399f3; --color-primary-hover:#60b1f7; --color-primary-focus:#097fe8; --color-primary-soft:rgba(9,127,232,.16);
+  --color-ink:#f6f5f4; --color-muted:#c7c3bf; --color-subtle:#928e89; --color-background:#262522; --color-surface:#31302e; --color-surface-alt:#292825; --color-surface-secondary:#2f2e2c; --color-surface-raised:#3a3936;
+  --color-line:rgba(255,255,255,.12); --color-line-strong:rgba(255,255,255,.2); --color-control-hover:rgba(255,255,255,.08); --color-control-disabled:rgba(255,255,255,.1);
+  --color-accent:#3399f3; --color-danger:#ff7369; --color-success:#54b5af; --color-warning:#f38b43; --color-on-primary:#fff;
+  --color-code-bg:#1e1d1b; --color-code-ink:#f6f5f4; --color-bg-soft:var(--color-surface-alt); --color-surface-soft:var(--color-surface-alt);
+  --el-bg-color:#31302e; --el-bg-color-overlay:#3a3936; --el-fill-color-blank:#31302e; --el-fill-color-light:#3a3936; --el-fill-color-lighter:rgba(255,255,255,.06); --el-fill-color-dark:#262522;
+  --el-text-color-primary:#f6f5f4; --el-text-color-regular:#c7c3bf; --el-text-color-secondary:#c7c3bf; --el-text-color-placeholder:#928e89;
+  --el-border-color:rgba(255,255,255,.2); --el-border-color-light:rgba(255,255,255,.12); --el-border-color-lighter:rgba(255,255,255,.08); --el-mask-color:rgba(0,0,0,.66);
+}
